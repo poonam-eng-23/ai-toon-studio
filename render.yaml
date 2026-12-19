@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: ai-toon-studio-api
+    env: docker
+    plan: free
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: IMAGE_PROVIDER
+        value: auto
+      - key: STORY_PROVIDER
+        value: auto
+      - key: TTS_PROVIDER
+        value: auto

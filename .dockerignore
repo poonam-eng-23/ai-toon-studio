@@ -1,0 +1,16 @@
+node_modules/
+frontend/node_modules/
+frontend/dist/
+backend/.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+.env
+backend/.env
+backend/storage/videos/*
+backend/storage/scenes/*
+backend/storage/audio/*
+backend/storage/music/*
+backend/storage/temp/*
+backend/storage/*.db
+.git/

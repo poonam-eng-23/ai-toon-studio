@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+storage/videos/*
+storage/scenes/*
+storage/audio/*
+storage/music/*
+storage/temp/*
+storage/*.db
+.git/
